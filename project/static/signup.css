@@ -1,4 +1,4 @@
- body {
+body {
     font-family: Arial, sans-serif;
     background-color: #f4f4f4;
 
@@ -11,7 +11,7 @@
 }
 
 form {
-    background-color: #dca4ed;
+    background-color: #dec0e8;
 
     padding: 20px;
     border-radius: 8px;
@@ -58,4 +58,8 @@ button {
 
 button:hover {
     background-color: #218838;
+}
+
+p {
+    text-align: center;
 }
